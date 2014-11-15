@@ -45,7 +45,7 @@ As mentioned, uploading the software to the Arduino is a bit fiddly. Remember, y
 
 Once you are ready (or found a geek friend to give you a hand):
 
-- Download and install the Arduino IDE: http://arduino.cc/en/Main/Software
+- Download and install the Arduino IDE: http://arduino.cc/en/Main/Software (The first time you run the IDE you may be asked to install Java.  If you are on a Mac and have trouble with the Java install, you may need to use Apple's official Java for OS X: http://support.apple.com/kb/DL1572 -- search Apple's website for the most recent Java download)
 - Install the USB Host Shield 2 library: https://github.com/felis/USB_Host_Shield_2.0
 - Upload the keyboard combiner sketch: https://raw.githubusercontent.com/davidbkemp/KeyboardCombinerArduinoSketch/master/KeyboardCombiner.ino
 
