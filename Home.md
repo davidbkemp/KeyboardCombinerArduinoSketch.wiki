@@ -22,11 +22,11 @@ The hardware is a lot easier to assemble than it first looks. The exposed electr
 Assuming you already have pedals and a keyboard (more on those in a moment), all you need to purchase is:
 
 - One Arduino Leonardo (with headers): http://arduino.cc/en/Main/ArduinoBoardLeonardo
-![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Leonardo.JPG)
+![Arduino Leonardo](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Leonardo.JPG)
 - One Circuits At Home USB Host Shield 2 (Assembled): http://www.circuitsathome.com/products-page/arduino-shields
-![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/UsbHostShield.JPG)
+![USB Host Shield](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/UsbHostShield.JPG)
 - One Micro B USB cable (unfortunately they don't normally come with the Arduino).
-![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Cable.JPG)
+![Micro B USB Cable](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Cable.JPG)
 
 Make sure you purchase a Leonardo model Arduino. Currently, only the Leonardo, the Due, and the Micro can act as USB clients.  The Due is bigger and more expensive than the Leonardo, and the makers of the USB shield do not guarantee that the shield will work with the Due without some fiddly modifications.  The Micro is smaller, and I have no idea if it will work with any of the Circuits At Home USB shields.
 
@@ -39,7 +39,7 @@ Two more warnings. Unless you actually enjoy soldering stuff:
 
 The fully assembled USB Host Shield has metal pins that plug straight into the "headers" of the Arduino.  It is fairly obvious which way around the shield needs to be oriented relative to the Arduino. You should find that they plug together quite snugly to the point where none of the pins are exposed.  Take care not to bend the pins, especially if/when you ever pull them apart again.
 
-![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/CombinedLeonardoPlusUsbShield.JPG)
+![USB Shield plugged into the Leonardo](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/CombinedLeonardoPlusUsbShield.JPG)
 
 ## The Software
 The Arduino cannot do anything until some software has been uploaded onto it.  You only need to do this once. From then on, you can use your keyboard combiner on any Apple computer without installing or configuring anything on that computer. 
