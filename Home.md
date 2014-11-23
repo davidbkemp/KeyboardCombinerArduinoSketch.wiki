@@ -39,8 +39,6 @@ Two more warnings. Unless you actually enjoy soldering stuff:
 
 The fully assembled USB Host Shield has metal pins that plug straight into the "headers" of the Arduino.  It is fairly obvious which way around the shield needs to be oriented relative to the Arduino. You should find that they plug together quite snugly to the point where none of the pins are exposed.  Take care not to bend the pins, especially if/when you ever pull them apart again.
 
-You will also need a Micro-B USB cable to plug the Arduino into your computer.  Unfortunately the Arduino does not typically come with one included.
-
 ![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/CombinedLeonardoPlusUsbShield.JPG)
 
 ## The Software
