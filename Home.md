@@ -17,15 +17,20 @@ While I find foot pedals reduce the strain on my left arm and wrist tendons, I s
 
 ## The Hardware
 
-The hardware is a lot easier to assemble than it first looks.  Assuming you already have pedals and a keyboard (more on those in a moment), all you need to purchase is:
+The hardware is a lot easier to assemble than it first looks. The exposed electronics make these look much more scary than they really are. They are normally purchased by electronics enthusiasts but, I promise, the closest thing to "doing electronics" you need to do is the ten seconds it takes to simply plug two things together.
 
-- One Arduino Leonardo (with headers): http://arduino.cc/en/Main/ArduinoBoardLeonardo 
+Assuming you already have pedals and a keyboard (more on those in a moment), all you need to purchase is:
+
+- One Arduino Leonardo (with headers): http://arduino.cc/en/Main/ArduinoBoardLeonardo
+![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Leonardo.JPG)
 - One Circuits At Home USB Host Shield 2 (Assembled): http://www.circuitsathome.com/products-page/arduino-shields
-- One Micro B USB cable.
+![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/UsbHostShield.JPG)
+- One Micro B USB cable (unfortunately they don't normally come with the Arduino).
+![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/Cable.JPG)
 
-The exposed electronics make these look much more scary than they really are. They are normally purchased by electronics enthusiasts but, I promise, the closest thing to "doing electronics" you need to do is the ten seconds it takes to simply plug the shield into the Arduino.
+Make sure you purchase a Leonardo model Arduino. Currently, only the Leonardo, the Due, and the Micro can act as USB clients.  The Due is bigger and more expensive than the Leonardo, and the makers of the USB shield do not guarantee that the shield will work with the Due without some fiddly modifications.  The Micro is smaller, and I have no idea if it will work with any of the Circuits At Home USB shields.
 
-Make sure you purchase a Leonardo model Arduino. Currently, only the Leonardo and the Due can act as USB clients.  The Due is bigger and more expensive than the Leonardo, and the makers of the USB shield do not guarantee that the shield will work with the Due without some fiddly modifications. So stick with the Leonardo.
+So I highly recommend that you buy the Leonardo.
 
 Two more warnings. Unless you actually enjoy soldering stuff:
 
@@ -35,6 +40,8 @@ Two more warnings. Unless you actually enjoy soldering stuff:
 The fully assembled USB Host Shield has metal pins that plug straight into the "headers" of the Arduino.  It is fairly obvious which way around the shield needs to be oriented relative to the Arduino. You should find that they plug together quite snugly to the point where none of the pins are exposed.  Take care not to bend the pins, especially if/when you ever pull them apart again.
 
 You will also need a Micro-B USB cable to plug the Arduino into your computer.  Unfortunately the Arduino does not typically come with one included.
+
+![](http://davidbkemp.github.io/KeyboardCombinerArduinoSketch/CombinedLeonardoPlusUsbShield.JPG)
 
 ## The Software
 The Arduino cannot do anything until some software has been uploaded onto it.  You only need to do this once. From then on, you can use your keyboard combiner on any Apple computer without installing or configuring anything on that computer. 
@@ -47,7 +54,7 @@ Once you are ready (or found a geek friend to give you a hand):
 
 - Download and install the Arduino IDE: http://arduino.cc/en/Main/Software (The first time you run the IDE you may be asked to install Java.  If you are on a Mac and have trouble with the Java install, you may need to use Apple's official Java for OS X: http://support.apple.com/kb/DL1572 -- search Apple's website for the most recent Java download)
 - Install the USB Host Shield 2 library: https://github.com/felis/USB_Host_Shield_2.0
-- Upload the keyboard combiner sketch: https://raw.githubusercontent.com/davidbkemp/KeyboardCombinerArduinoSketch/master/KeyboardCombiner.ino
+- Upload the keyboard combiner sketch: https://raw.githubusercontent.com/davidbkemp/KeyboardCombinerArduinoSketch/blob/master/KeyboardCombiner.ino
 
 ## Usage
 The keyboard combiner assumes that your pedals have been configured to generate the desired shift, alt, control, and/or command modifier key presses (more on this in a moment).
