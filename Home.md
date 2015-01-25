@@ -130,3 +130,6 @@ I have found the following keyboards and pedals work with the keyboard combiner 
 Unfortunately, not all keyboards and pedals currently work with the keyboard combiner. It is not clear why they don't work.  Here are some known to not work at all with the keyboard combiner:
 - Fragpedal Quad pedals http://www.gamingmouse.com/gaming/fragpedal/quad/
 - LightIO keyboards http://www.lightio.com/
+
+## Reporting issues
+Please report issues and submit and enhancement suggestions here https://github.com/davidbkemp/KeyboardCombinerArduinoSketch/issues
